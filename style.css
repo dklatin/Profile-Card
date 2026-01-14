@@ -1,0 +1,135 @@
+  body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, #eea2a2 0%, #bbc1bf 19%, #57c6e1 42%, #b49fda 79%, #7ac5d8 100%);
+            font-family: Arial, sans-serif;
+        }
+
+        .id-card {
+            width: 320px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            overflow: hidden;
+            text-align: center;
+            border: 5px solid #646262;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4ce4c8, #357abd);
+            padding: 20px;
+            color: white;
+        }
+
+        .profile-pic {
+            width: 97px;
+            height: 100px;
+            border-radius: 50%;
+            border: 4px solid #070707;
+            object-fit: cover;
+            margin-top: 10px;
+        }
+
+        .logo img {
+            width: 90px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .name {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 10px 0 4px;
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        }
+
+        .role {
+            font-size: 14px;
+            opacity: 0.9;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .info {
+            font-size: 14px;
+            margin: 6px 0;
+            color: #333;
+            font-family: 'Verdana', sans-serif;
+
+        }
+
+         /* QR Code */
+        .qr-code {
+            margin: 15px auto;
+            width: 120px;
+            height: 120px;
+        }
+
+        .qr-code img {
+            width: 100%;
+            height: 100%;
+        }
+        /* Social Icons */
+        .social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social a {
+            color: #4a90e2;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .social a:hover {
+            color: #222;
+        }
+
+        .social i {
+            font-size: 24px;
+        }
+
+         /* Button */
+
+        .btn {
+            background: linear-gradient(135deg, #4ce4c8, #357abd);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 10px 2px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .btn:hover {
+            background: linear-gradient(135deg, #357abd, #4ce4c8);
+        }
+.btn a {
+            color: rgb(8, 0, 0);
+            text-decoration: none;
+            
+        }
+        .footer {
+            background: #1e837e;
+            padding: 10px;
+            font-size: 12px;
+            color: #e7d45d;
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+        }
